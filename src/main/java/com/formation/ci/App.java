@@ -15,7 +15,7 @@ public class App {
 
     /** Additionne deux entiers. */
     public static int additionner(int a, int b) {
-        return a - b;
+        return a + b;
     }
 
     public static void main(String[] args) {
