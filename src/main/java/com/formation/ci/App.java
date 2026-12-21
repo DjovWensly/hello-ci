@@ -24,3 +24,4 @@ public class App {
         System.out.println("2 + 3 = " + additionner(2, 3));
     }
 }
+// test CI
